@@ -1,0 +1,1217 @@
+{
+ "pulled": "2026-12-04",
+ "all_time_total": 19639473,
+ "product_labels": 21,
+ "yearly": [
+  {
+   "year": 2012,
+   "total": 72368,
+   "credit_reporting": 1873,
+   "other": 70495,
+   "families": {
+    "Mortgage": 38107,
+    "Credit & prepaid cards": 15352,
+    "Bank accounts": 12210,
+    "Student loans": 2840,
+    "Vehicle & personal loans": 1986,
+    "Credit reporting": 1873
+   },
+   "big3": 1811,
+   "timely_pct": 96.5358,
+   "monetary_pct": 9.0869,
+   "nonmonetary_pct": 9.7971,
+   "in_progress": 0
+  },
+  {
+   "year": 2013,
+   "total": 108214,
+   "credit_reporting": 14380,
+   "other": 93834,
+   "families": {
+    "Mortgage": 49398,
+    "Credit reporting": 14380,
+    "Bank accounts": 13388,
+    "Credit & prepaid cards": 13105,
+    "Debt collection": 11068,
+    "Vehicle & personal loans": 3311,
+    "Student loans": 3005,
+    "Money transfer & crypto": 559
+   },
+   "big3": 13610,
+   "timely_pct": 98.831,
+   "monetary_pct": 8.242,
+   "nonmonetary_pct": 13.0833,
+   "in_progress": 0
+  },
+  {
+   "year": 2014,
+   "total": 152908,
+   "credit_reporting": 29238,
+   "other": 123670,
+   "families": {
+    "Mortgage": 42940,
+    "Debt collection": 39032,
+    "Credit reporting": 29238,
+    "Bank accounts": 14662,
+    "Credit & prepaid cards": 14310,
+    "Vehicle & personal loans": 7158,
+    "Student loans": 4282,
+    "Money transfer & crypto": 1170,
+    "Other": 116
+   },
+   "big3": 28246,
+   "timely_pct": 97.7123,
+   "monetary_pct": 6.1115,
+   "nonmonetary_pct": 14.0764,
+   "in_progress": 0
+  },
+  {
+   "year": 2015,
+   "total": 168272,
+   "credit_reporting": 34270,
+   "other": 134002,
+   "families": {
+    "Mortgage": 42328,
+    "Debt collection": 39565,
+    "Credit reporting": 34270,
+    "Credit & prepaid cards": 19081,
+    "Bank accounts": 17137,
+    "Vehicle & personal loans": 9452,
+    "Student loans": 4501,
+    "Money transfer & crypto": 1626,
+    "Other": 312
+   },
+   "big3": 32991,
+   "timely_pct": 97.2539,
+   "monetary_pct": 6.2244,
+   "nonmonetary_pct": 13.0016,
+   "in_progress": 0
+  },
+  {
+   "year": 2016,
+   "total": 191292,
+   "credit_reporting": 44080,
+   "other": 147212,
+   "families": {
+    "Credit reporting": 44080,
+    "Mortgage": 41454,
+    "Debt collection": 40334,
+    "Bank accounts": 21846,
+    "Credit & prepaid cards": 22314,
+    "Vehicle & personal loans": 11144,
+    "Student loans": 8083,
+    "Money transfer & crypto": 1574,
+    "Other": 463
+   },
+   "big3": 42905,
+   "timely_pct": 96.6036,
+   "monetary_pct": 6.2585,
+   "nonmonetary_pct": 12.0679,
+   "in_progress": 0
+  },
+  {
+   "year": 2017,
+   "total": 242745,
+   "credit_reporting": 89954,
+   "other": 152791,
+   "families": {
+    "Credit reporting": 89954,
+    "Debt collection": 47835,
+    "Mortgage": 30555,
+    "Student loans": 17161,
+    "Credit & prepaid cards": 22983,
+    "Bank accounts": 19718,
+    "Vehicle & personal loans": 10666,
+    "Money transfer & crypto": 3708,
+    "Other": 165
+   },
+   "big3": 74486,
+   "timely_pct": 97.2004,
+   "monetary_pct": 4.8401,
+   "nonmonetary_pct": 10.628,
+   "in_progress": 0
+  },
+  {
+   "year": 2018,
+   "total": 257130,
+   "credit_reporting": 111596,
+   "other": 145534,
+   "families": {
+    "Credit reporting": 111596,
+    "Debt collection": 51078,
+    "Mortgage": 24563,
+    "Credit & prepaid cards": 24242,
+    "Bank accounts": 21207,
+    "Student loans": 8769,
+    "Vehicle & personal loans": 10245,
+    "Money transfer & crypto": 5430
+   },
+   "big3": 88329,
+   "timely_pct": 98.2876,
+   "monetary_pct": 4.6335,
+   "nonmonetary_pct": 13.4586,
+   "in_progress": 0
+  },
+  {
+   "year": 2019,
+   "total": 277239,
+   "credit_reporting": 138556,
+   "other": 138683,
+   "families": {
+    "Credit reporting": 138556,
+    "Debt collection": 46333,
+    "Credit & prepaid cards": 25823,
+    "Mortgage": 22700,
+    "Bank accounts": 21734,
+    "Student loans": 7208,
+    "Vehicle & personal loans": 9803,
+    "Money transfer & crypto": 5082
+   },
+   "big3": 116796,
+   "timely_pct": 98.5035,
+   "monetary_pct": 4.1084,
+   "nonmonetary_pct": 15.3377,
+   "in_progress": 1
+  },
+  {
+   "year": 2020,
+   "total": 444212,
+   "credit_reporting": 283715,
+   "other": 160497,
+   "families": {
+    "Credit reporting": 283715,
+    "Debt collection": 53868,
+    "Credit & prepaid cards": 33879,
+    "Mortgage": 24652,
+    "Bank accounts": 24238,
+    "Money transfer & crypto": 8306,
+    "Vehicle & personal loans": 11169,
+    "Student loans": 4385
+   },
+   "big3": 252704,
+   "timely_pct": 98.9746,
+   "monetary_pct": 2.9105,
+   "nonmonetary_pct": 6.1869,
+   "in_progress": 0
+  },
+  {
+   "year": 2021,
+   "total": 495940,
+   "credit_reporting": 307538,
+   "other": 188402,
+   "families": {
+    "Credit reporting": 307538,
+    "Debt collection": 70300,
+    "Credit & prepaid cards": 31822,
+    "Bank accounts": 29556,
+    "Mortgage": 26527,
+    "Money transfer & crypto": 13896,
+    "Vehicle & personal loans": 12175,
+    "Student loans": 4126
+   },
+   "big3": 255502,
+   "timely_pct": 98.7577,
+   "monetary_pct": 2.8576,
+   "nonmonetary_pct": 8.8704,
+   "in_progress": 1
+  },
+  {
+   "year": 2022,
+   "total": 800245,
+   "credit_reporting": 604181,
+   "other": 196064,
+   "families": {
+    "Credit reporting": 604181,
+    "Debt collection": 59438,
+    "Credit & prepaid cards": 39879,
+    "Bank accounts": 37582,
+    "Mortgage": 23278,
+    "Money transfer & crypto": 13534,
+    "Vehicle & personal loans": 14401,
+    "Student loans": 7952
+   },
+   "big3": 549219,
+   "timely_pct": 99.3608,
+   "monetary_pct": 2.1059,
+   "nonmonetary_pct": 32.6626,
+   "in_progress": 0
+  },
+  {
+   "year": 2023,
+   "total": 1292041,
+   "credit_reporting": 1046866,
+   "other": 245175,
+   "families": {
+    "Credit reporting": 1046866,
+    "Debt collection": 68590,
+    "Bank accounts": 49873,
+    "Credit & prepaid cards": 59444,
+    "Mortgage": 22853,
+    "Money transfer & crypto": 13749,
+    "Vehicle & personal loans": 20037,
+    "Student loans": 10629
+   },
+   "big3": 978748,
+   "timely_pct": 99.5733,
+   "monetary_pct": 1.5754,
+   "nonmonetary_pct": 42.1314,
+   "in_progress": 0
+  },
+  {
+   "year": 2024,
+   "total": 2734252,
+   "credit_reporting": 2365584,
+   "other": 368668,
+   "families": {
+    "Credit reporting": 2365584,
+    "Debt collection": 158307,
+    "Credit & prepaid cards": 82312,
+    "Bank accounts": 52821,
+    "Mortgage": 21438,
+    "Money transfer & crypto": 16751,
+    "Student loans": 14643,
+    "Vehicle & personal loans": 22396
+   },
+   "big3": 2298244,
+   "timely_pct": 99.7177,
+   "monetary_pct": 0.8684,
+   "nonmonetary_pct": 50.0709,
+   "in_progress": 0
+  },
+  {
+   "year": 2025,
+   "total": 5442915,
+   "credit_reporting": 4810284,
+   "other": 632631,
+   "families": {
+    "Credit reporting": 4810284,
+    "Debt collection": 287460,
+    "Credit & prepaid cards": 96480,
+    "Money transfer & crypto": 84619,
+    "Bank accounts": 84195,
+    "Mortgage": 24697,
+    "Student loans": 21275,
+    "Vehicle & personal loans": 33905
+   },
+   "big3": 4671207,
+   "timely_pct": 99.5499,
+   "monetary_pct": 0.48,
+   "nonmonetary_pct": 40.6443,
+   "in_progress": 274
+  },
+  {
+   "year": 2026,
+   "total": 6957164,
+   "credit_reporting": 6353227,
+   "other": 603937,
+   "families": {
+    "Credit reporting": 6353227,
+    "Debt collection": 291011,
+    "Credit & prepaid cards": 97708,
+    "Bank accounts": 84755,
+    "Money transfer & crypto": 36593,
+    "Mortgage": 32383,
+    "Vehicle & personal loans": 42777,
+    "Student loans": 18710
+   },
+   "big3": 6163849,
+   "timely_pct": 99.5967,
+   "monetary_pct": 0.4502,
+   "nonmonetary_pct": 27.0109,
+   "in_progress": 632022
+  }
+ ],
+ "non_credit_reporting": [
+  {
+   "year": 2012,
+   "total": 70495,
+   "monetary_pct": 9.3,
+   "nonmonetary_pct": 9.4078,
+   "timely_pct": 96.4466
+  },
+  {
+   "year": 2013,
+   "total": 93834,
+   "monetary_pct": 9.3911,
+   "nonmonetary_pct": 9.4422,
+   "timely_pct": 98.6924
+  },
+  {
+   "year": 2014,
+   "total": 123670,
+   "monetary_pct": 7.3858,
+   "nonmonetary_pct": 9.4259,
+   "timely_pct": 97.1933
+  },
+  {
+   "year": 2015,
+   "total": 134002,
+   "monetary_pct": 7.682,
+   "nonmonetary_pct": 9.7103,
+   "timely_pct": 96.5911
+  },
+  {
+   "year": 2016,
+   "total": 147212,
+   "monetary_pct": 8.0272,
+   "nonmonetary_pct": 8.502,
+   "timely_pct": 95.6254
+  },
+  {
+   "year": 2017,
+   "total": 152791,
+   "monetary_pct": 7.4553,
+   "nonmonetary_pct": 7.0587,
+   "timely_pct": 96.9147
+  },
+  {
+   "year": 2018,
+   "total": 145534,
+   "monetary_pct": 7.8621,
+   "nonmonetary_pct": 8.6145,
+   "timely_pct": 97.4934
+  },
+  {
+   "year": 2019,
+   "total": 138683,
+   "monetary_pct": 7.8921,
+   "nonmonetary_pct": 7.4422,
+   "timely_pct": 97.6154
+  },
+  {
+   "year": 2020,
+   "total": 160497,
+   "monetary_pct": 7.6924,
+   "nonmonetary_pct": 7.4132,
+   "timely_pct": 97.7034
+  },
+  {
+   "year": 2021,
+   "total": 188402,
+   "monetary_pct": 7.285,
+   "nonmonetary_pct": 7.9038,
+   "timely_pct": 97.5929
+  },
+  {
+   "year": 2022,
+   "total": 196064,
+   "monetary_pct": 8.3223,
+   "nonmonetary_pct": 9.0159,
+   "timely_pct": 98.0073
+  },
+  {
+   "year": 2023,
+   "total": 245175,
+   "monetary_pct": 7.9812,
+   "nonmonetary_pct": 11.5163,
+   "timely_pct": 98.2739
+  },
+  {
+   "year": 2024,
+   "total": 368668,
+   "monetary_pct": 6.2254,
+   "nonmonetary_pct": 19.558,
+   "timely_pct": 98.4376
+  },
+  {
+   "year": 2025,
+   "total": 632631,
+   "monetary_pct": 3.9842,
+   "nonmonetary_pct": 15.7989,
+   "timely_pct": 97.0623
+  }
+ ],
+ "families_2025": {
+  "Credit reporting": {
+   "total": 4810284,
+   "monetary_pct": 0.0191,
+   "nonmonetary_pct": 43.9119,
+   "explanation_pct": 56.0141,
+   "untimely_response_pct": 0.0536,
+   "timely_yes_pct": 99.877,
+   "timely_no_pct": 0.123,
+   "top_issues": [
+    [
+     "Incorrect information on your report",
+     2815210,
+     58.5248
+    ],
+    [
+     "Improper use of your report",
+     1098871,
+     22.8442
+    ],
+    [
+     "Problem with a company's investigation into an existing problem",
+     855158,
+     17.7777
+    ],
+    [
+     "Problem with fraud alerts or security freezes",
+     15069,
+     0.3133
+    ],
+    [
+     "Unable to get your credit report or credit score",
+     14849,
+     0.3087
+    ]
+   ],
+   "top_companies": [
+    [
+     "EQUIFAX, INC.",
+     1644975,
+     34.197
+    ],
+    [
+     "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+     1570073,
+     32.6399
+    ],
+    [
+     "Experian Information Solutions Inc.",
+     1361887,
+     28.312
+    ],
+    [
+     "CBC Companies, Inc.",
+     30729,
+     0.6388
+    ],
+    [
+     "LEXISNEXIS",
+     19394,
+     0.4032
+    ]
+   ],
+   "companies": 2031
+  },
+  "Debt collection": {
+   "total": 287460,
+   "monetary_pct": 0.2018,
+   "nonmonetary_pct": 25.3555,
+   "explanation_pct": 73.4544,
+   "untimely_response_pct": 0.9807,
+   "timely_yes_pct": 97.0382,
+   "timely_no_pct": 2.9618,
+   "top_issues": [
+    [
+     "Attempts to collect debt not owed",
+     115682,
+     40.2428
+    ],
+    [
+     "Written notification about debt",
+     64049,
+     22.281
+    ],
+    [
+     "Took or threatened to take negative or legal action",
+     48577,
+     16.8987
+    ],
+    [
+     "False statements or representation",
+     38457,
+     13.3782
+    ],
+    [
+     "Communication tactics",
+     9517,
+     3.3107
+    ]
+   ],
+   "top_companies": [
+    [
+     "EQUIFAX, INC.",
+     26638,
+     9.2667
+    ],
+    [
+     "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+     24625,
+     8.5664
+    ],
+    [
+     "Experian Information Solutions Inc.",
+     20128,
+     7.002
+    ],
+    [
+     "Resurgent Capital Services L.P.",
+     17633,
+     6.1341
+    ],
+    [
+     "ENCORE CAPITAL GROUP INC.",
+     13624,
+     4.7394
+    ]
+   ],
+   "companies": 2727
+  },
+  "Credit & prepaid cards": {
+   "total": 96480,
+   "monetary_pct": 12.8058,
+   "nonmonetary_pct": 19.6549,
+   "explanation_pct": 67.4617,
+   "untimely_response_pct": 0.0767,
+   "timely_yes_pct": 99.3221,
+   "timely_no_pct": 0.6779,
+   "top_issues": [
+    [
+     "Problem with a purchase shown on your statement",
+     19810,
+     20.5328
+    ],
+    [
+     "Incorrect information on your report",
+     13735,
+     14.2361
+    ],
+    [
+     "Getting a credit card",
+     10805,
+     11.1992
+    ],
+    [
+     "Problem with a company's investigation into an existing problem",
+     10126,
+     10.4954
+    ],
+    [
+     "Other features, terms, or problems",
+     8416,
+     8.7231
+    ]
+   ],
+   "top_companies": [
+    [
+     "CAPITAL ONE FINANCIAL CORPORATION",
+     9948,
+     10.3109
+    ],
+    [
+     "CITIBANK, N.A.",
+     8651,
+     8.9666
+    ],
+    [
+     "EQUIFAX, INC.",
+     8447,
+     8.7552
+    ],
+    [
+     "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+     6632,
+     6.874
+    ],
+    [
+     "SYNCHRONY FINANCIAL",
+     6580,
+     6.8201
+    ]
+   ],
+   "companies": 564
+  },
+  "Bank accounts": {
+   "total": 84195,
+   "monetary_pct": 10.579,
+   "nonmonetary_pct": 4.8364,
+   "explanation_pct": 84.4896,
+   "untimely_response_pct": 0.095,
+   "timely_yes_pct": 99.2767,
+   "timely_no_pct": 0.7233,
+   "top_issues": [
+    [
+     "Managing an account",
+     44959,
+     53.3987
+    ],
+    [
+     "Problem caused by your funds being low",
+     11939,
+     14.1802
+    ],
+    [
+     "Closing an account",
+     10178,
+     12.0886
+    ],
+    [
+     "Problem with a lender or other company charging your account",
+     9609,
+     11.4128
+    ],
+    [
+     "Opening an account",
+     6957,
+     8.263
+    ]
+   ],
+   "top_companies": [
+    [
+     "NAVY FEDERAL CREDIT UNION",
+     10606,
+     12.5969
+    ],
+    [
+     "JPMORGAN CHASE & CO.",
+     8937,
+     10.6146
+    ],
+    [
+     "WELLS FARGO & COMPANY",
+     8181,
+     9.7167
+    ],
+    [
+     "CAPITAL ONE FINANCIAL CORPORATION",
+     7912,
+     9.3972
+    ],
+    [
+     "BANK OF AMERICA, NATIONAL ASSOCIATION",
+     6680,
+     7.934
+    ]
+   ],
+   "companies": 472
+  },
+  "Money transfer & crypto": {
+   "total": 84619,
+   "monetary_pct": 2.4037,
+   "nonmonetary_pct": 1.5387,
+   "explanation_pct": 95.9264,
+   "untimely_response_pct": 0.1288,
+   "timely_yes_pct": 98.7851,
+   "timely_no_pct": 1.2149,
+   "top_issues": [
+    [
+     "Other transaction problem",
+     53893,
+     63.689
+    ],
+    [
+     "Fraud or scam",
+     11179,
+     13.211
+    ],
+    [
+     "Unauthorized transactions or other transaction problem",
+     5758,
+     6.8046
+    ],
+    [
+     "Trouble accessing funds in your mobile or digital wallet",
+     3038,
+     3.5902
+    ],
+    [
+     "Money was not available when promised",
+     2429,
+     2.8705
+    ]
+   ],
+   "top_companies": [
+    [
+     "Block, Inc.",
+     42569,
+     50.3067
+    ],
+    [
+     "Early Warning Services, LLC",
+     19703,
+     23.2844
+    ],
+    [
+     "Paypal Holdings, Inc",
+     5482,
+     6.4785
+    ],
+    [
+     "JPMORGAN CHASE & CO.",
+     1967,
+     2.3245
+    ],
+    [
+     "Chime Financial Inc",
+     1670,
+     1.9736
+    ]
+   ],
+   "companies": 464
+  },
+  "Vehicle & personal loans": {
+   "total": 33905,
+   "monetary_pct": 2.4008,
+   "nonmonetary_pct": 5.3207,
+   "explanation_pct": 91.4378,
+   "untimely_response_pct": 0.8406,
+   "timely_yes_pct": 97.1892,
+   "timely_no_pct": 2.8108,
+   "top_issues": [
+    [
+     "Repossession",
+     5932,
+     17.4959
+    ],
+    [
+     "Managing the loan or lease",
+     5895,
+     17.3868
+    ],
+    [
+     "Charged fees or interest you didn't expect",
+     3434,
+     10.1283
+    ],
+    [
+     "Problems at the end of the loan or lease",
+     2687,
+     7.9251
+    ],
+    [
+     "Getting a loan or lease",
+     2664,
+     7.8572
+    ]
+   ],
+   "top_companies": [
+    [
+     "SANTANDER HOLDINGS USA, INC.",
+     1853,
+     5.4653
+    ],
+    [
+     "ALLY FINANCIAL INC.",
+     1415,
+     4.1734
+    ],
+    [
+     "Westlake Services, LLC",
+     1323,
+     3.9021
+    ],
+    [
+     "CREDIT ACCEPTANCE CORPORATION",
+     1207,
+     3.5599
+    ],
+    [
+     "CAPITAL ONE FINANCIAL CORPORATION",
+     1152,
+     3.3977
+    ]
+   ],
+   "companies": 1100
+  },
+  "Mortgage": {
+   "total": 24697,
+   "monetary_pct": 1.7209,
+   "nonmonetary_pct": 2.721,
+   "explanation_pct": 94.963,
+   "untimely_response_pct": 0.5952,
+   "timely_yes_pct": 98.4897,
+   "timely_no_pct": 1.5103,
+   "top_issues": [
+    [
+     "Trouble during payment process",
+     12680,
+     51.3423
+    ],
+    [
+     "Struggling to pay mortgage",
+     5980,
+     24.2135
+    ],
+    [
+     "Applying for a mortgage or refinancing an existing mortgage",
+     2597,
+     10.5154
+    ],
+    [
+     "Closing on a mortgage",
+     2051,
+     8.3047
+    ],
+    [
+     "Incorrect information on your report",
+     785,
+     3.1785
+    ]
+   ],
+   "top_companies": [
+    [
+     "Shellpoint Partners, LLC",
+     3287,
+     13.3093
+    ],
+    [
+     "Mr. Cooper Group Inc.",
+     2167,
+     8.7743
+    ],
+    [
+     "WELLS FARGO & COMPANY",
+     1237,
+     5.0087
+    ],
+    [
+     "Freedom Mortgage Company",
+     1180,
+     4.7779
+    ],
+    [
+     "Ocwen Financial Corporation",
+     1115,
+     4.5147
+    ]
+   ],
+   "companies": 765
+  },
+  "Student loans": {
+   "total": 21275,
+   "monetary_pct": 0.423,
+   "nonmonetary_pct": 1.1704,
+   "explanation_pct": 82.7262,
+   "untimely_response_pct": 14.8061,
+   "timely_yes_pct": 69.6639,
+   "timely_no_pct": 30.3361,
+   "top_issues": [
+    [
+     "Dealing with your lender or servicer",
+     12055,
+     56.6627
+    ],
+    [
+     "Struggling to repay your loan",
+     4292,
+     20.1739
+    ],
+    [
+     "Incorrect information on your report",
+     2137,
+     10.0447
+    ],
+    [
+     "Improper use of your report",
+     1364,
+     6.4113
+    ],
+    [
+     "Problem with a company's investigation into an existing problem",
+     640,
+     3.0082
+    ]
+   ],
+   "top_companies": [
+    [
+     "MOHELA",
+     7844,
+     36.8696
+    ],
+    [
+     "Nelnet, Inc.",
+     4295,
+     20.188
+    ],
+    [
+     "Maximus Federal Services, Inc.",
+     2498,
+     11.7415
+    ],
+    [
+     "Servicer under contract with Federal Student Aid",
+     1637,
+     7.6945
+    ],
+    [
+     "EdFinancial Services",
+     1629,
+     7.6569
+    ]
+   ],
+   "companies": 172
+  }
+ },
+ "growth_2019_2025": {
+  "Credit reporting": {
+   "y2019": 138556,
+   "y2025": 4810284,
+   "multiple": 34.72
+  },
+  "Debt collection": {
+   "y2019": 46333,
+   "y2025": 287460,
+   "multiple": 6.2
+  },
+  "Credit & prepaid cards": {
+   "y2019": 25823,
+   "y2025": 96480,
+   "multiple": 3.74
+  },
+  "Mortgage": {
+   "y2019": 22700,
+   "y2025": 24697,
+   "multiple": 1.09
+  },
+  "Bank accounts": {
+   "y2019": 21734,
+   "y2025": 84195,
+   "multiple": 3.87
+  },
+  "Student loans": {
+   "y2019": 7208,
+   "y2025": 21275,
+   "multiple": 2.95
+  },
+  "Vehicle & personal loans": {
+   "y2019": 9803,
+   "y2025": 33905,
+   "multiple": 3.46
+  },
+  "Money transfer & crypto": {
+   "y2019": 5082,
+   "y2025": 84619,
+   "multiple": 16.65
+  }
+ },
+ "bureaus": {
+  "Equifax": [
+   {
+    "year": 2022,
+    "total": 184666,
+    "nonmonetary_pct": 0.4348,
+    "explanation_pct": 99.5641,
+    "monetary_pct": 0.0005
+   },
+   {
+    "year": 2023,
+    "total": 329181,
+    "nonmonetary_pct": 40.5482,
+    "explanation_pct": 59.4497,
+    "monetary_pct": 0.0009
+   },
+   {
+    "year": 2024,
+    "total": 752722,
+    "nonmonetary_pct": 63.6207,
+    "explanation_pct": 36.3789,
+    "monetary_pct": 0.0004
+   },
+   {
+    "year": 2025,
+    "total": 1680537,
+    "nonmonetary_pct": 63.4402,
+    "explanation_pct": 36.5598,
+    "monetary_pct": 0.0,
+    "issues": {
+     "Incorrect information on your report": 57.5395,
+     "Improper use of your report": 22.3674,
+     "Problem with a company's investigation into an existing problem": 17.5475
+    }
+   }
+  ],
+  "TransUnion": [
+   {
+    "year": 2022,
+    "total": 186803,
+    "nonmonetary_pct": 84.9981,
+    "explanation_pct": 14.9917,
+    "monetary_pct": 0.0102
+   },
+   {
+    "year": 2023,
+    "total": 342699,
+    "nonmonetary_pct": 88.2795,
+    "explanation_pct": 11.7173,
+    "monetary_pct": 0.0032
+   },
+   {
+    "year": 2024,
+    "total": 790670,
+    "nonmonetary_pct": 87.2776,
+    "explanation_pct": 12.7216,
+    "monetary_pct": 0.0006
+   },
+   {
+    "year": 2025,
+    "total": 1601849,
+    "nonmonetary_pct": 64.4521,
+    "explanation_pct": 35.5477,
+    "monetary_pct": 0.0001,
+    "issues": {
+     "Incorrect information on your report": 57.889,
+     "Improper use of your report": 23.2468,
+     "Problem with a company's investigation into an existing problem": 16.7837
+    }
+   }
+  ],
+  "Experian": [
+   {
+    "year": 2022,
+    "total": 177750,
+    "nonmonetary_pct": 44.6841,
+    "explanation_pct": 55.3018,
+    "monetary_pct": 0.0141
+   },
+   {
+    "year": 2023,
+    "total": 306868,
+    "nonmonetary_pct": 24.9612,
+    "explanation_pct": 75.0248,
+    "monetary_pct": 0.0121
+   },
+   {
+    "year": 2024,
+    "total": 754852,
+    "nonmonetary_pct": 18.6242,
+    "explanation_pct": 81.365,
+    "monetary_pct": 0.0091
+   },
+   {
+    "year": 2025,
+    "total": 1388821,
+    "nonmonetary_pct": 0.4322,
+    "explanation_pct": 99.5585,
+    "monetary_pct": 0.0092,
+    "issues": {
+     "Incorrect information on your report": 57.6915,
+     "Improper use of your report": 21.2238,
+     "Problem with a company's investigation into an existing problem": 18.8956
+    }
+   }
+  ]
+ },
+ "cr_2025_company_share": {
+  "Equifax": 34.197,
+  "TransUnion": 32.6399,
+  "Experian": 28.312
+ },
+ "cr_2025_other_companies": 2028,
+ "student_loans_timely": {
+  "2019": {
+   "total": 7208,
+   "timely_pct": 97.0172,
+   "not_timely_pct": 2.9828
+  },
+  "2024": {
+   "total": 14643,
+   "timely_pct": 94.4547,
+   "not_timely_pct": 5.5453
+  },
+  "2025": {
+   "total": 21275,
+   "timely_pct": 69.6639,
+   "not_timely_pct": 30.3361
+  }
+ },
+ "product_map": [
+  {
+   "label": "Bank account or service",
+   "family": "Bank accounts",
+   "years": "2012\u20132017"
+  },
+  {
+   "label": "Checking or savings account",
+   "family": "Bank accounts",
+   "years": "2017\u20132026"
+  },
+  {
+   "label": "Credit card",
+   "family": "Credit & prepaid cards",
+   "years": "2012\u20132026"
+  },
+  {
+   "label": "Prepaid card",
+   "family": "Credit & prepaid cards",
+   "years": "2014\u20132026"
+  },
+  {
+   "label": "Credit card or prepaid card",
+   "family": "Credit & prepaid cards",
+   "years": "2017\u20132023"
+  },
+  {
+   "label": "Credit reporting",
+   "family": "Credit reporting",
+   "years": "2012\u20132017"
+  },
+  {
+   "label": "Credit reporting, credit repair services, or other personal consumer reports",
+   "family": "Credit reporting",
+   "years": "2017\u20132023"
+  },
+  {
+   "label": "Credit reporting or other personal consumer reports",
+   "family": "Credit reporting",
+   "years": "2023\u20132026"
+  },
+  {
+   "label": "Debt collection",
+   "family": "Debt collection",
+   "years": "2013\u20132026"
+  },
+  {
+   "label": "Debt or credit management",
+   "family": "Debt collection",
+   "years": "2023\u20132026"
+  },
+  {
+   "label": "Money transfers",
+   "family": "Money transfer & crypto",
+   "years": "2013\u20132017"
+  },
+  {
+   "label": "Virtual currency",
+   "family": "Money transfer & crypto",
+   "years": "2014\u20132017"
+  },
+  {
+   "label": "Money transfer, virtual currency, or money service",
+   "family": "Money transfer & crypto",
+   "years": "2017\u20132026"
+  },
+  {
+   "label": "Mortgage",
+   "family": "Mortgage",
+   "years": "2012\u20132026"
+  },
+  {
+   "label": "Other financial service",
+   "family": "Other",
+   "years": "2014\u20132017"
+  },
+  {
+   "label": "Student loan",
+   "family": "Student loans",
+   "years": "2012\u20132026"
+  },
+  {
+   "label": "Consumer Loan",
+   "family": "Vehicle & personal loans",
+   "years": "2012\u20132017"
+  },
+  {
+   "label": "Payday loan",
+   "family": "Vehicle & personal loans",
+   "years": "2013\u20132017"
+  },
+  {
+   "label": "Vehicle loan or lease",
+   "family": "Vehicle & personal loans",
+   "years": "2017\u20132026"
+  },
+  {
+   "label": "Payday loan, title loan, or personal loan",
+   "family": "Vehicle & personal loans",
+   "years": "2017\u20132023"
+  },
+  {
+   "label": "Payday loan, title loan, personal loan, or advance loan",
+   "family": "Vehicle & personal loans",
+   "years": "2023\u20132026"
+  }
+ ]
+}
