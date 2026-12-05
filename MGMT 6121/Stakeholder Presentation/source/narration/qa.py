@@ -16,8 +16,11 @@ def _num(m):
     if re.fullmatch(r"(19|20)\d\d", t):
         return " " + _ie.number_to_words(t, group=2) + " "
     return " " + _ie.number_to_words(t) + " "
+def _ord(m):
+    return " " + _ie.number_to_words(_ie.ordinal(m.group(1))) + " "
 def norm(t):
     t = t.lower().replace("%", " percent ").replace("×", " times ")
+    t = re.sub(r"(\d+)(?:st|nd|rd|th)\b", _ord, t)  # 4th -> fourth
     t = re.sub(r"\d[\d,]*(\.\d+)?", _num, t)
     t = t.replace("-", " ")
     t = re.sub(r"[^a-z ]", " ", t)
