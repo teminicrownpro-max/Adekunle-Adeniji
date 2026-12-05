@@ -16,7 +16,7 @@ import soundfile as sf  # noqa: E402
 import torch  # noqa: E402
 from audiotokenizer import AudioTokenizer  # noqa: E402  (installed by the yarngpt wheel)
 from transformers import AutoModelForCausalLM, StoppingCriteria, StoppingCriteriaList  # noqa: E402
-from qa import asr, cer, wer  # noqa: E402,F401
+from qa import asr, cer, num_mismatch, wer  # noqa: E402,F401
 
 WORK = os.environ.get("NARRATION_WORK", os.path.join(os.path.dirname(os.path.abspath(__file__)), "work"))
 CFG = f"{WORK}/models/wavtokenizer_mediumdata_frame75_3s_nq1_code4096_dim512_kmeans200_attn.yaml"
@@ -59,7 +59,7 @@ def trim(w, thr_db=-42, pad=0.06):
 def score(text, w):
     n = len(text.split()); d = len(w) / SR
     h = asr(w, max_tokens=2 * n + 12, beam=3) if d > 0.2 else ""
-    c = cer(text, h)
+    c = cer(text, h) + 0.25 * num_mismatch(text, h)  # a wrong number is a serious error
     hi, lo = 0.55 * n + 1.2, 0.18 * n
     pen = max(0, d - hi) / hi + max(0, lo - d) / max(lo, 0.1)
     return c + pen, c, d, h

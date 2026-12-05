@@ -12,14 +12,14 @@ SLIDES = [
         'Good evening, everyone, and thank you for joining us.',
         'We are Group eight, Adekunle Adeniji and Kola Bankole.',
         'Our presentation is called, More Complaints, Less Relief.',
-        'We analysed nineteen point six million complaints',
+        'We studied nineteen point six million complaints',
         'from the Consumer Financial Protection Bureau,',
         'to show financial services leaders where consumers are struggling,',
         'and how well companies are responding.',
     ],
     # 2 Agenda
     [
-        'Our audience is leaders at banks, lenders, credit bureaus and payment apps,',
+        'Our audience is leaders at banks, lenders, credit agencies and payment apps,',
         'plus the regulators who supervise them.',
         'Our business question is this:',
         'where should companies focus, to cut complaints and resolve them better?',
@@ -32,7 +32,7 @@ SLIDES = [
     # 3 Data
     [
         'Our data is the Consumer Complaint Database,',
-        'a public government dataset that is updated every day.',
+        'a public government database, updated every single day.',
         'We downloaded it on the fourth of December.',
         'It holds nineteen point six million complaints, going back to twenty eleven.',
         'We took three steps to prepare the data.',
@@ -47,7 +47,7 @@ SLIDES = [
         'Here are the four numbers to remember.',
         'Complaints in twenty twenty five were twenty times higher than in twenty nineteen.',
         'Eighty eight percent of them were about credit reporting.',
-        'Companies answered ninety nine point five percent of complaints on time,',
+        'The companies answered ninety nine point five percent of complaints on time,',
         'so speed is not the problem.',
         'But outside credit reporting, only four percent of complaints',
         'won money back in twenty twenty five,',
@@ -63,7 +63,7 @@ SLIDES = [
         'Credit reporting accounts for ninety percent of that growth.',
         'Its share went from half of all complaints, to eighty eight percent.',
         'And twenty twenty six is not slowing down.',
-        'With a month still to go, complaints are already',
+        'With one month still to go, complaints are already',
         'twenty eight percent above all of twenty twenty five.',
     ],
     # 6 Issues and companies
@@ -71,12 +71,12 @@ SLIDES = [
         'Now let us drill into the credit reporting complaints from twenty twenty five.',
         'There were four point eight million of them,',
         'and the picture is very concentrated.',
-        'Ninety nine percent cite just three issues,',
+        'Ninety nine percent of them cite just three issues,',
         'led by incorrect information on a credit report, at fifty eight point five percent.',
         'Ninety five percent name one of the three bureaus: Equifax, TransUnion, or Experian.',
-        'The other two thousand and twenty eight companies share less than five percent.',
+        'More than two thousand other companies share less than five percent.',
         'So the biggest lever is credit report accuracy,',
-        'and how disputes are handled.',
+        'and how consumer disputes are handled.',
     ],
     # 7 Outside credit reporting
     [
@@ -88,7 +88,7 @@ SLIDES = [
         'Thirteen percent of those complaints involve fraud or a scam.',
         'Debt collection grew six times,',
         'and forty percent of those consumers say they do not owe the debt.',
-        'Mortgage is the one product that stayed flat.',
+        'Mortgages are the one product that stayed flat.',
         'Next, let us look at how companies are responding.',
     ],
     # 8 Monetary relief
@@ -102,7 +102,7 @@ SLIDES = [
         'The grey line, all complaints, fell from nine point one percent in twenty twelve,',
         'to under half a percent,',
         'partly because credit reporting complaints rarely involve money.',
-        'So the orange line removes credit reporting.',
+        'So the orange line leaves out credit reporting.',
         'It held at around eight percent for a decade,',
         'then halved to four percent between twenty twenty three and twenty twenty five.',
     ],
@@ -123,7 +123,7 @@ SLIDES = [
     ],
     # 10 Bureaus
     [
-        'The most surprising finding is in the three credit bureaus.',
+        'The most surprising finding is in the three credit agencies.',
         'Their complaints are almost identical:',
         'about fifty eight percent incorrect information,',
         'twenty two percent improper use,',
@@ -154,8 +154,8 @@ SLIDES = [
         'Number one: fix report accuracy at the source.',
         'Incorrect information alone drove two point eight million complaints,',
         'about half of everything filed in twenty twenty five.',
-        'So the bureaus, and the lenders that supply their data, have the biggest lever.',
-        'Number two: make dispute outcomes consistent across the bureaus,',
+        'So the agencies, and the lenders that supply their data, have the biggest lever.',
+        'Number two: make dispute outcomes consistent across the agencies,',
         'with supervisors reviewing why relief ranges',
         'from under one percent to sixty four percent.',
         'Number three: close service gaps where complaints are growing.',

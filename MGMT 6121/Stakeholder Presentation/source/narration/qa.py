@@ -43,3 +43,11 @@ def cer(ref, hyp):
     """Letter error rate with spaces removed, so 'trans union' == 'transunion'."""
     r, h = "".join(norm(ref)), "".join(norm(hyp))
     return _lev(r, h)/max(1, len(r))
+NUMW = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen "
+           "seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand "
+           "million point percent".split())
+def nums(t):
+    return [w for w in norm(t) if w in NUMW]
+def num_mismatch(ref, hyp):
+    """1 if the numbers heard differ from the numbers in the script, else 0."""
+    return int(nums(ref) != nums(hyp))
